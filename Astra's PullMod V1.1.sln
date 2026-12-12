@@ -1,0 +1,24 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Astra's PullMod V1.1", "Astra's PullMod V1.1.csproj", "{92BFE592-9E85-BA34-3EDD-A839050DEE83}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{92BFE592-9E85-BA34-3EDD-A839050DEE83}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92BFE592-9E85-BA34-3EDD-A839050DEE83}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92BFE592-9E85-BA34-3EDD-A839050DEE83}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92BFE592-9E85-BA34-3EDD-A839050DEE83}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DFA23AEE-EA2E-4B9C-916A-E30623BAA926}
+	EndGlobalSection
+EndGlobal

@@ -158,6 +158,12 @@ public class Main : MonoBehaviour
         UpHillPull = MenuHelper.LSlider("Uphill power", UpHillPull, .001f, .1f);
         int MethodIndex = Array.IndexOf(PullMethods.Modes, CurrentMode);
         CurrentMode = PullMethods.Modes[MenuHelper.LDropdown("Method", "Method", PullMethods.Names, MethodIndex)];
+        if (MenuHelper.Button(AdvancedSettings ? "Advanced [-]" : "Advanced [+]"))
+        {
+            AdvancedSettings = !AdvancedSettings;
+            MenuHelper.CloseDropdowns();
+        }
+        if (!LayoutAdvancedSettings) return;
         InputBase.SelectedIndex = MenuHelper.LDropdown("Input", "Input", InputBase.InputNames, InputBase.SelectedIndex);
         CurrentHand = (HandMode)MenuHelper.LDropdown("Hand", "Hand", Hands, (int)CurrentHand);
         GUI.enabled = LayoutMethod != PullMode.Classic;
@@ -165,8 +171,6 @@ public class Main : MonoBehaviour
         int SelectedActivation = MenuHelper.LDropdown("Activation", "Activation", Activations, ActivationIndex);
         if (LayoutMethod != PullMode.Classic) CurrentActivation = (ActivationMode)SelectedActivation;
         GUI.enabled = true;
-        if (MenuHelper.Button(AdvancedSettings ? "Advanced [-]" : "Advanced [+]")) AdvancedSettings = !AdvancedSettings;
-        if (!LayoutAdvancedSettings) return;
         if (LayoutMethod != PullMode.Classic)
         {
             MaxPull = MenuHelper.LSlider("Max pull", MaxPull, .01f, 1f);
